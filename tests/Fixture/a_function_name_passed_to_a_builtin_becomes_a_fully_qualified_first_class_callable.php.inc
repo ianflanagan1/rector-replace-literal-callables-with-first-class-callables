@@ -7,9 +7,9 @@ function strlen(string $s): int
     return -1;
 }
 
-function lengths(array $strings): array
+function run(): array
 {
-    return array_map('strlen', $strings);
+    return array_map('strlen', ['abc']);
 }
 
 ?>
@@ -23,9 +23,9 @@ function strlen(string $s): int
     return -1;
 }
 
-function lengths(array $strings): array
+function run(): array
 {
-    return array_map(\strlen(...), $strings);
+    return array_map(\strlen(...), ['abc']);
 }
 
 ?>
